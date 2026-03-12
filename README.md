@@ -15,11 +15,10 @@ I am a 2026 Batch student at **G. Pulla Reddy Engineering College** focused on t
 ---
 
 ### 📂 Featured Projects
-* **[Student Management System](https://github.com/sri-2005a/Student-Management-System-Java):** A Java-based CRUD application demonstrating OOP principles.
-* **Smart Street Light System:** An IoT project utilizing automation logic and sensor integration for energy efficiency.
 
----
-
+* **[Smart Lab Inventory Manager](https://github.com/sri-2005a/Smart-Lab-Inventory-Manager):** A Java Swing GUI application built to manage EEE lab components. It features real-time stock monitoring, automated issuance logs, and custom row-highlighting for low inventory.
+* **[Student Management System](https://github.com/sri-2005a/Student-Management-System-Java):** A console-based Java application demonstrating Core Java concepts, CRUD operations, and Object-Oriented Programming (OOP).
+* **Smart Street Light System:** A hardware-software IoT project using ESP32 and PIR sensors to optimize energy consumption through automated illumination logic.
 ### 📫 Connect with me
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/srilakshmiediga)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:srilakshmiediga79@gmail.com)
